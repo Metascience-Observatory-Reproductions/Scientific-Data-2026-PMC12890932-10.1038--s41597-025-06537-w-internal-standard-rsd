@@ -12,6 +12,10 @@
 Anliang Huang, Jifeng Liu, Yunshu Zhang, Saiyu Shi, Yifeng Hao, Dong Shang, Qingkai Zhang, Shurong Ma, Peiyuan Yin. "A Serum and Urine Metabolomics Dataset of TCM Syndromes in Cholelithiasis". *Scientific Data* 13 (2026), article s41597-025-06537-w.
 DOI: [10.1038/s41597-025-06537-w](https://doi.org/10.1038/s41597-025-06537-w) · Europe PMC: [PMC12890932](https://europepmc.org/article/PMC/PMC12890932)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplementary Table S3 (`41597_2025_6537_MOESM2_ESM.xlsx`, `Sheet1`), titled in its first cell "Table S3 Uniformity of the internal standards." It has one row per internal standard (116 rows; `113_IS-LCA`, `114_IS-DCA`, ...), with `Metabolite_Category`, `Num_Observations`, and for retention time (RT), peak area and precursor mass a mean, an SD and an RSD in percent. `<name>.csv` is a transcription of the sheet (the unnamed first column is called `Row`).
@@ -155,7 +159,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "The work was funded by the Science and Technology Plan of Liaoning Province (Key Research and Development Program Project, No.2025JH2/101800026), the Young Elite Scientists Sponsorship Program by CAST (No: 2022QNRC001), the Basic Scientific Research Project of Higher Education Institutions of the Liaoning Provincial Department of Education (LJ232510161004) and Natural Science Foundation of Liaoning Province (No.2025-MS-250)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
